@@ -1,5 +1,5 @@
 # Social Practice JSON File Structure
-### Below is the formatting that will be used for writing a social practice JSON:
+### Formatting of Social Practice JSON:
 ```
 { “socialPractice”: 
   { “name”: “of social practice here”,
@@ -66,7 +66,7 @@
 
 ```
 
-### Additionally Below is an Example Social Practice JSON
+### Example of Social Practice JSON
 
 ```
 { “socialPractice”: 
