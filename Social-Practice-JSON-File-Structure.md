@@ -111,7 +111,8 @@
          “outcomes”: [ “Invitee.relationship.Inviter.evaluation.personality!” ] 
       },
       {“action”: “[Actor]: Talk about [Actor!job]”, 
-“conditions”: [ NULL ] “outcomes”: [ Invitee.relationship.Inviter.evaluation.stability; ] 
+         “conditions”: [ NULL ] 
+         “outcomes”: [ Invitee.relationship.Inviter.evaluation.stability; ] 
       },
       {“action”: “[Actor]: Ask about [Hobby]”, 
          “conditions”: [ NULL ] 
